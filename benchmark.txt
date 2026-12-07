@@ -1,0 +1,6 @@
+Linux-6.18.64-x86_64-with-glibc2.41 | Python 3.13.5
+100 queries per batch; median of 5 trials; 90 hits and 10 misses
+    1,000 | linear 0.000993s | indexed 0.000006s | build 0.000024s | 174.2x | peak index 0.053 MiB
+   10,000 | linear 0.009866s | indexed 0.000018s | build 0.000510s | 561.6x | peak index 0.422 MiB
+  100,000 | linear 0.107377s | indexed 0.000047s | build 0.005473s | 2279.3x | peak index 7.500 MiB
+1,000,000 | linear 1.131654s | indexed 0.000061s | build 0.050529s | 18470.0x | peak index 60.000 MiB
