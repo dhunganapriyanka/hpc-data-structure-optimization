@@ -3,6 +3,6 @@ test_existing (__main__.SearchTests.test_existing) ... ok
 test_missing (__main__.SearchTests.test_missing) ... ok
 
 ----------------------------------------------------------------------
-Ran 3 tests in 0.000s
+Ran 3 tests in 0.001s
 
 OK
